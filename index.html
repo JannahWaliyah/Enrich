@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrich by Malaysia Airlines | Step into a world of extraordinary experiences</title>
+    <meta name="description" content="Discover a lifetime of excitement and adventure with Enrich.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Alert Banner -->
+    <div class="alert-banner" id="alertBanner">
+        <div class="container-fluid">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-exclamation-triangle text-warning me-2"></i>
+                    <span><strong>Important Notice:</strong> There will be revision to our AmBank Enrich Visa Credit Cards Terms and Conditions effective from 1 August 2025</span>
+                    <a href="#" class="text-primary ms-2">Read more</a>
+                </div>
+                <button class="btn-close" onclick="closeAlert()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container">
+                <div class="logo-section">
+                    <a href="#" class="enrich-logo"><img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/Enrich-Logo-White.png" alt="Enrich"/></a>
+                    <a href="#" class="oneworld-logo"><img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/oneworld-logo.svg" alt="oneworld"/></a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Promotions</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">For Business</a></li>
+                        <li><a href="#">Malaysia Airlines</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="search-icon"><i class="fa fa-search"></i></button>
+                    <div class="user-auth">
+                        <a href="#">Log In</a> / <a href="#">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero-section">
+            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-homepage-banner/generic-banner-june-2025/Enrich-Homepage---Masthead-Banner-2880x880_V1.jpg" alt="A world of travel. A life of rewards." class="hero-bg-image">
+            
+            <!-- Login Banner -->
+            <div class="login-banner">
+                <div class="container">
+                    <div class="login-banner-content">
+                        <div class="flex-grow-1">
+                            <p class="mb-0">Log in to your Enrich account to enjoy 5% off flights, personalized offers, and more. Not a member? 
+                                <a href="#" class="text-primary fw-bold">Sign up now</a>
+                            </p>
+                        </div>
+                        <button class="btn btn-primary login-btn">LOG IN</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation Tabs -->
+    <section class="navigation-tabs">
+        <div class="container-fluid">
+            <nav class="nav nav-tabs justify-content-center">
+                <a class="nav-link active" href="#" data-tab="flights">
+                    <i class="fas fa-plane me-2"></i>Purchase Flights
+                </a>
+                <a class="nav-link" href="#" data-tab="redeem">
+                    <i class="fas fa-gift me-2"></i>Redeem Flights
+                </a>
+                <a class="nav-link" href="#" data-tab="hotels">
+                    <i class="fas fa-hotel me-2"></i>Enrich Hotels
+                </a>
+                <a class="nav-link" href="#" data-tab="experience">
+                    <i class="fas fa-map-marker-alt me-2"></i>Enrich Xperience
+                </a>
+                <a class="nav-link" href="#" data-tab="money">
+                    <i class="fas fa-credit-card me-2"></i>EnrichMoney
+                </a>
+                <a class="nav-link" href="#" data-tab="checkin">
+                    <i class="fas fa-check me-2"></i>Check-in
+                </a>
+                <a class="nav-link text-danger" href="#" data-tab="more">
+                    <i class="fas fa-th-large me-2"></i>More
+                </a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Enrich Highlights -->
+    <section class="enrich-highlights py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">Premium Experiences</h2>
+                <p class="section-description text-muted">Discover exclusive benefits and rewards designed for our valued members</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a href="#" class="highlight-link">
+                        <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-homepage-banner/tiles-banner/new/Enrich-Homepage-Tiles-Banner_signup%20(1).png" alt="Join Enrich for free today" class="img-fluid rounded">
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="#" class="highlight-link">
+                        <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-homepage-banner/tiles-banner/new/Enrich-Homepage-Tiles-Banner_benefit%20(1).png" alt="Membership Benefits" class="img-fluid rounded">
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="#" class="highlight-link">
+                        <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-homepage-banner/tiles-banner/Enrich-Homepage-Tiles-Banner_earn.png" alt="Earn & Redeem with our Partners" class="img-fluid rounded">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Destinations -->
+    <section class="trending-destinations py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title mb-3">Popular Destinations</h2>
+                <p class="section-description text-muted">Discover popular destinations with great redemption value</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="row g-4" id="destinationsRow">
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/ba9c67e46accd49f3689c0e5a2588829fef31d5339c8cd59a03ca16991805bfa.jpg" alt="Bangkok" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/8aa001c9d0af0da4e83989965fb22b0e9d22772fdb70af83bdfc722f435eead9.jpg" alt="Singapore" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/f4deb1b45e1d1322ac94a872c70f528570b03b98c709e93b3fd103cf25514b39.jpg" alt="Bali" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/327e8952efb980adaa3332ecf03bf3ace51871b3bb8874f5e6dbc763cd6387c3.jpg" alt="Guangzhou" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/e16d87909dba1c34aee60f8e09343ee09089700bcb7c60605ce8cfeb81c64208.jpg" alt="Hong Kong" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/0fd2f6eb6a8b33a3770c23229ba57dbcb3f03e008206f98f75970edb83929855.jpg" alt="Taipei" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/0b32f1a3aaf81ecb451cddffe038e0ee5c1e50a50c0932d95ddcda6506a6abc1.jpg" alt="Tokyo" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/4e46a2ace35a885bb3000c01c9a41a4db02a8fe0f2a9654a3cc09fff89a037d8.jpg" alt="Melbourne" class="img-fluid rounded">
+                        </a>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <a href="#" class="destination-link">
+                            <img src="https://res5.email.malaysiaairlines.com/res/malaysiaairlines_mid_prod5/6dd0d0f0aa52717f235a2a72bf1ff1b9e2085b987aec924f54d4a6629ff6e732.jpg" alt="London" class="img-fluid rounded">
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Navigation Arrows -->
+                <button class="carousel-nav-btn prev-btn" onclick="scrollDestinations('prev')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-nav-btn next-btn" onclick="scrollDestinations('next')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Carousel -->
+    <section class="main-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slides" id="mainCarouselSlides">
+                <div class="carousel-slide active">
+                    <a href="https://enrich.malaysiaairlines.com/enrichmoney/promotions/topup-and-get-bonus-points.html">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-money/aug25-bonus-campaign/EnrichMoney-Carousel-Banner-1920x360.jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-money/aug25-bonus-campaign/Masthead-750x562%20(50).jpg" alt="EnrichMoney Bonus Campaign" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://enrich.malaysiaairlines.com/enrich/news/oneworld/redemption.html">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/news-information/july25-oneworld/Enrich-Oneworld---Carousel-Banner---1920x360.jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/news-information/july25-oneworld/Enrich-Oneworld---Carousel-Banner---750x562.jpg" alt="Oneworld Redemption" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://www.malaysiaairlines.com/my/en/promotions/time-for-malaysia-airlines.html">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/mh-flight-campaign/aug25-offer/7-aug/Carousel-Priority-1920x360%20(3).jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/mh-flight-campaign/aug25-offer/7-aug/Priority-750x562_MastheadBanner%20(6).jpg" alt="Malaysia Airlines Promotion" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://www.enrichhotels.com/?utm_source=enrich-campaign-page&utm_medium=banner&utm_campaign=Stay-More-Earn-More-Promo&utm_term=07-2025&utm_content=book-now">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-hotels/aug25-offer/EH-CarouselBanner-1920x360%20(1).jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-hotels/aug25-offer/EH-Masthead-mobile-750x562.jpg" alt="Enrich Hotels Campaign" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://enrich.malaysiaairlines.com/enrich/partners/financial-services/co-brand-cards/ambank.html">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-products/aug25-ambank/Carousel-1920x360-withlogo%20(2).jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-products/aug25-ambank/Ambank-Masthead-750x562%20(1).jpg" alt="AmBank Enrich Credit Card" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://enrich.malaysiaairlines.com/enrich/products/enrich-saver/fixed-redemption.html">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-saver/Carousel-1920x360%20(9).jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-saver/ES-Masthead-750x562%20(3).jpg" alt="Enrich Saver" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+                <div class="carousel-slide">
+                    <a href="https://enrichexperience.malaysiaairlines.com/">
+                        <picture>
+                            <source srcset="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-xperiences/may2025-banner/EH-Carousel-Banner_1920x360%20(8).jpg" media="(min-width: 768px)">
+                            <img src="https://www.malaysiaairlines.com/content/dam/mas/enrich/enrich-revamp/enrich-xperiences/may2025-banner/Masthead-750x562%20(45).jpg" alt="Enrich Xperience" class="carousel-image">
+                        </picture>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Pause/Play Button -->
+            <button class="carousel-control-btn pause-play-btn" id="pausePlayBtn">
+                <i class="fas fa-pause" id="playPauseIcon"></i>
+            </button>
+            
+            <!-- Navigation Arrows -->
+            <button class="carousel-control-btn carousel-prev" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-control-btn carousel-next" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <!-- Dot Indicators -->
+            <div class="carousel-dots">
+                <button class="carousel-dot active" onclick="currentSlide(1)"></button>
+                <button class="carousel-dot" onclick="currentSlide(2)"></button>
+                <button class="carousel-dot" onclick="currentSlide(3)"></button>
+                <button class="carousel-dot" onclick="currentSlide(4)"></button>
+                <button class="carousel-dot" onclick="currentSlide(5)"></button>
+                <button class="carousel-dot" onclick="currentSlide(6)"></button>
+                <button class="carousel-dot" onclick="currentSlide(7)"></button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Membership Tiers -->
+    <section class="membership-tiers py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="membership-image">
+                        <img src="https://images.pexels.com/photos/259100/pexels-photo-259100.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Enrich Credit Cards - Blue, Silver, Gold, Platinum" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="membership-content">
+                        <h2 class="membership-title">Blue, Silver, Gold, Platinum –<br>Earn & Unlock More Each Time</h2>
+                        
+                        <div class="membership-benefits">
+                            <div class="benefit-item">
+                                <div class="benefit-bullet"></div>
+                                <p>Priority check-in, boarding, and baggage handling</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-bullet"></div>
+                                <p>Complimentary access to Malaysia Airlines Golden Lounges</p>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-bullet"></div>
+                                <p>Bonus points on every booking</p>
+                            </div>
+                        </div>
+                        
+                        <a href="https://enrich.malaysiaairlines.com/enrich/about-enrich/membership.html" class="btn btn-primary membership-btn">
+                            See Tier Benefits
+                            <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Products -->
+    <section class="news-products py-5">
+        <div class="container">
+            <h2 class="section-title mb-4">News & Products</h2>
+            <div class="carousel-container">
+                <div class="row g-4" id="newsProductsRow">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.pexels.com/photos/259100/pexels-photo-259100.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="AmBank Enrich Visa">
+                                <div class="ambank-overlay">
+                                    <img src="https://via.placeholder.com/200x50/ffffff/000000?text=AmBank+VISA" alt="AmBank Visa" class="ambank-logo">
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Discover the new features of AmBank Enrich Visa Credit Cards.</h5>
+                                <a href="#" class="btn-link">Apply now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.pexels.com/photos/1796730/pexels-photo-1796730.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="Enrich Xperience">
+                                <div class="enrich-overlay">
+                                    <div class="enrich-logo-overlay">Enrich<span class="xperience-text">xperience</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Unlock more perks plus 10% off your first redemption</h5>
+                                <a href="#" class="btn-link">Find out more</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="Enrich Hotels">
+                                <div class="enrich-overlay">
+                                    <div class="enrich-logo-overlay">Enrich<span class="hotels-text">hotels</span></div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Get up to 15,000 Enrich Points when you book stays in enrichhotels.com</h5>
+                                <a href="#" class="btn-link">Book now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card product-card">
+                            <div class="card-img-wrapper">
+                                <img src="https://images.pexels.com/photos/269077/pexels-photo-269077.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="Points Pool">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Experience convenience and more amazing perks with Points Pool</h5>
+                                <a href="#" class="btn-link">Find out more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Navigation Arrows -->
+                <button class="carousel-nav-btn prev-btn" onclick="scrollProducts('prev')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-nav-btn next-btn" onclick="scrollProducts('next')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrich Promotions -->
+    <section class="enrich-promotions py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="section-title">Enrich Promotions</h2>
+                <a href="#" class="see-more-link">See More</a>
+            </div>
+            <div class="carousel-container">
+                <div class="row g-4" id="promotionsRow">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card promotion-card">
+                            <img src="https://images.pexels.com/photos/2026324/pexels-photo-2026324.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="Malaysia Airlines Promotion">
+                            <div class="card-body">
+                                <h5 class="card-title">Enjoy extra 5% off or redeem Points at special rates on your next flight</h5>
+                                <a href="#" class="btn-link">Book now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card promotion-card">
+                            <img src="https://images.pexels.com/photos/259100/pexels-photo-259100.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="EnrichMoney">
+                            <div class="card-body">
+                                <h5 class="card-title">Get 20% Enrich Points back when you top-up EnrichMoney Points</h5>
+                                <a href="#" class="btn-link">Earn now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card promotion-card">
+                            <img src="https://images.pexels.com/photos/1796730/pexels-photo-1796730.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="Bank Conversion">
+                            <div class="card-body">
+                                <h5 class="card-title">Enjoy 10% Bonus Enrich Points when you convert your credit card points</h5>
+                                <a href="#" class="btn-link">Convert now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card promotion-card">
+                            <img src="https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&w=400&h=240&fit=crop" class="card-img-top" alt="Enrich Hotels Bonus">
+                            <div class="card-body">
+                                <h5 class="card-title">Enjoy 2X Bonus Enrich Points when you book via enrichhotels.com</h5>
+                                <a href="#" class="btn-link">Book now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Navigation Arrows -->
+                <button class="carousel-nav-btn prev-btn" onclick="scrollPromotions('prev')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-nav-btn next-btn" onclick="scrollPromotions('next')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <!-- Back to Top -->
+        <div class="back-to-top">
+            <button class="btn btn-link" onclick="scrollToTop()">
+                <i class="fas fa-angle-up"></i>
+                <span>Top</span>
+            </button>
+        </div>
+
+        <div class="container">
+            <!-- Mobile Accordion -->
+            <div class="d-lg-none">
+                <div class="accordion" id="footerAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#corporateInfo">
+                                Corporate Info
+                            </button>
+                        </h2>
+                        <div id="corporateInfo" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+                            <div class="accordion-body">
+                                <ul class="footer-links">
+                                    <li><a href="#">Malaysia Aviation Group</a></li>
+                                    <li><a href="#">Corporate Governance</a></li>
+                                    <li><a href="#">MAB Academy</a></li>
+                                    <li><a href="#">Leadership</a></li>
+                                    <li><a href="#">Invitation to Tenders</a></li>
+                                    <li><a href="#">Awards</a></li>
+                                    <li><a href="#">Careers</a></li>
+                                    <li><a href="#">News Releases</a></li>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Contact Us</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#commercialServices">
+                                Commercial Services
+                            </button>
+                        </h2>
+                        <div id="commercialServices" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+                            <div class="accordion-body">
+                                <ul class="footer-links">
+                                    <li><a href="#">MHcorporate</a></li>
+                                    <li><a href="#">Government Travel</a></li>
+                                    <li><a href="#">Flight Simulator</a></li>
+                                    <li><a href="#">Charter Services</a></li>
+                                    <li><a href="#">MHexplorer</a></li>
+                                    <li><a href="#">AMAL</a></li>
+                                    <li><a href="#">Enrich BizConnect</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#exerciseRights">
+                                Exercise your rights
+                            </button>
+                        </h2>
+                        <div id="exerciseRights" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+                            <div class="accordion-body">
+                                <img src="https://images.pexels.com/photos/147413/twitter-facebook-together-exchange-of-information-147413.jpeg?auto=compress&cs=tinysrgb&w=120&h=60&fit=crop" alt="MAVCOM" class="mavcom-logo">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desktop Grid -->
+            <div class="row d-none d-lg-flex">
+                <div class="col-lg-3">
+                    <h5 class="footer-heading">Corporate Info</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Malaysia Aviation Group</a></li>
+                        <li><a href="#">Corporate Governance</a></li>
+                        <li><a href="#">MAB Academy</a></li>
+                        <li><a href="#">Leadership</a></li>
+                        <li><a href="#">Invitation to Tenders</a></li>
+                        <li><a href="#">Awards</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">News Releases</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="footer-heading">Commercial Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">MHcorporate</a></li>
+                        <li><a href="#">Government Travel</a></li>
+                        <li><a href="#">Flight Simulator</a></li>
+                        <li><a href="#">Charter Services</a></li>
+                        <li><a href="#">MHexplorer</a></li>
+                        <li><a href="#">AMAL</a></li>
+                        <li><a href="#">Enrich BizConnect</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3"></div>
+                <div class="col-lg-3">
+                    <h5 class="footer-heading">Exercise your rights</h5>
+                    <img src="https://images.pexels.com/photos/147413/twitter-facebook-together-exchange-of-information-147413.jpeg?auto=compress&cs=tinysrgb&w=120&h=60&fit=crop" alt="MAVCOM" class="mavcom-logo">
+                </div>
+            </div>
+
+            <!-- Partner Logos and Social Media -->
+            <div class="row align-items-center mt-5 pt-4 border-top">
+                <div class="col-lg-6">
+                    <div class="partner-logos">
+                        <div class="enrich-logo-footer">Enrich</div>
+                        <div class="maswings-logo">MASwings</div>
+                        <div class="firefly-logo">firefly</div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="social-media">
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright and Legal -->
+            <div class="footer-bottom mt-4 pt-3 border-top">
+                <p class="copyright">© Malaysia Airlines Berhad Reg. No. 201401040794 (1116944-X)</p>
+                <div class="legal-links">
+                    <a href="#">Legal</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Accessibility</a>
+                    <a href="#">Terms and Conditions</a>
+                    <a href="#">Sales and Service Tax</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Search</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search by keyword">
+                        <button class="btn btn-primary" type="button">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

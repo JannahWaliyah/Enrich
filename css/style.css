@@ -1,0 +1,932 @@
+/* Custom CSS for Malaysia Airlines Enrich Homepage */
+
+:root {
+    --primary-blue: #1e3a8a;
+    --secondary-blue: #3b82f6;
+    --cyan: #06b6d4;
+    --green: #10b981;
+    --warning-yellow: #fef3c7;
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+/* Alert Banner */
+.alert-banner {
+    background-color: var(--warning-yellow);
+    color: #92400e;
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid #fbbf24;
+}
+
+.btn-close {
+    background: none;
+    border: none;
+    color: #92400e;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Header */
+.main-header {
+    background-color: var(--primary-blue);
+}
+
+.header-top {
+    padding: 12px 0;
+}
+
+.header-top .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.enrich-logo img {
+    height: 32px;
+}
+
+.oneworld-logo img {
+    height: 32px;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 24px;
+}
+
+.main-nav a {
+    color: white !important;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-icon {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.user-auth a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.user-auth a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+}
+
+.hero-bg-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.login-banner {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+}
+
+.login-banner-content {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-btn {
+    background-color: var(--primary-blue);
+    border: none;
+    padding: 8px 24px;
+    font-weight: 600;
+    white-space: nowrap;
+    margin-left: 16px;
+}
+
+/* Navigation Tabs */
+.navigation-tabs {
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0;
+}
+
+.nav-tabs {
+    border-bottom: none;
+}
+
+.nav-tabs .nav-link {
+    color: var(--text-light);
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 16px 24px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--secondary-blue);
+    border-bottom-color: var(--secondary-blue);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--secondary-blue);
+    border-bottom-color: var(--secondary-blue);
+    background-color: transparent;
+}
+
+.nav-tabs .nav-link.text-danger {
+    color: #dc2626 !important;
+}
+
+/* Enrich Highlights */
+.enrich-highlights {
+    background-color: #f8fafc;
+}
+
+.section-title {
+    color: var(--primary-blue);
+    font-weight: bold;
+    font-size: 1.75rem;
+}
+
+.section-description {
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.highlight-link {
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.highlight-link:hover {
+    transform: translateY(-4px);
+}
+
+.highlight-link img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Content Section */
+.content-section {
+    background-color: white;
+    padding: 80px 0;
+}
+
+.content-title {
+    color: var(--primary-blue);
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.content-subtitle {
+    color: var(--primary-blue);
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.content-text {
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+.signup-btn {
+    background-color: var(--secondary-blue);
+    border: none;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+    background-color: var(--primary-blue);
+    transform: translateY(-2px);
+}
+
+/* Main Carousel */
+.main-carousel {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .main-carousel {
+        height: 250px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .main-carousel {
+        height: 250px;
+    }
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+}
+
+.carousel-slide a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-control-btn {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.carousel-control-btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+.pause-play-btn {
+    top: 20px;
+    left: 20px;
+}
+
+.carousel-prev {
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+}
+
+.carousel-next {
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.carousel-dot.active,
+.carousel-dot:hover {
+    background: white;
+}
+
+/* Membership Tiers */
+.membership-tiers {
+    background-color: white;
+    padding: 60px 0; /* Reduced from default Bootstrap py-5 */
+}
+
+.membership-image img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.membership-title {
+    color: var(--primary-blue);
+    font-size: 1.75rem; /* Same as section-title */
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.membership-benefits {
+    margin-bottom: 1.5rem;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.benefit-bullet {
+    width: 8px;
+    height: 8px;
+    background-color: var(--secondary-blue);
+    border-radius: 50%;
+    margin-right: 0.75rem;
+    margin-top: 0.4rem;
+    flex-shrink: 0;
+}
+
+.benefit-item p {
+    color: var(--text-light);
+    font-size: 1rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.membership-btn {
+    background-color: var(--primary-blue);
+    border: none;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.membership-btn:hover {
+    background-color: var(--secondary-blue);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .membership-title {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    
+    .membership-content {
+        text-align: center;
+        margin-top: 1.5rem;
+    }
+    
+    .membership-tiers {
+        padding: 40px 0;
+    }
+}
+
+/* Trending Destinations */
+.trending-destinations {
+    background-color: #f8fafc;
+}
+
+
+.destination-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+#destinationsRow {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 16px;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* Internet Explorer 10+ */
+}
+
+#destinationsRow::-webkit-scrollbar {
+    display: none; /* WebKit */
+}
+
+#destinationsRow .col-lg-3 {
+    flex: 0 0 300px;
+    max-width: 300px;
+}
+
+/* Main Carousel */
+
+/* News & Products */
+.news-products {
+    background-color: white;
+}
+
+.carousel-container {
+    position: relative;
+}
+
+.product-card,
+.promotion-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.product-card:hover,
+.promotion-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-wrapper {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-img-top,
+.promotion-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.ambank-overlay,
+.enrich-overlay {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ambank-logo {
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.enrich-logo-overlay {
+    background-color: white;
+    color: var(--primary-blue);
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.xperience-text {
+    color: #8b5cf6;
+}
+
+.hotels-text {
+    color: #06b6d4;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+.btn-link {
+    color: var(--secondary-blue);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.btn-link:hover {
+    color: var(--primary-blue);
+    text-decoration: underline;
+}
+
+.carousel-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+    z-index: 5;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+.carousel-nav-btn:hover {
+    background-color: #f8fafc;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn {
+    left: -20px;
+}
+
+.next-btn {
+    right: -20px;
+}
+
+.carousel-nav-btn:hover {
+    background-color: #f8fafc;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn {
+    left: -20px;
+}
+
+.next-btn {
+    right: -20px;
+}
+
+/* Enrich Promotions */
+.enrich-promotions {
+    background-color: #f8fafc;
+}
+
+.see-more-link {
+    color: var(--secondary-blue);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.see-more-link:hover {
+    color: var(--primary-blue);
+    text-decoration: underline;
+}
+
+/* App Download */
+.app-download {
+    background-color: #f1f5f9;
+}
+
+.app-download-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.app-icon {
+    width: 64px;
+    height: 64px;
+    background-color: var(--secondary-blue);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+}
+
+.app-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.app-subtitle {
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+.store-badges {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.store-badge img {
+    height: 40px;
+    transition: opacity 0.3s ease;
+}
+
+.store-badge:hover img {
+    opacity: 0.8;
+}
+
+.app-preview-img {
+    height: 120px;
+    border-radius: 8px;
+}
+
+/* Footer */
+.main-footer {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+}
+
+.back-to-top {
+    text-align: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.back-to-top .btn {
+    color: var(--secondary-blue);
+    text-decoration: none;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.back-to-top .btn:hover {
+    color: var(--primary-blue);
+}
+
+.footer-heading {
+    color: var(--cyan);
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--secondary-blue);
+}
+
+.accordion-button {
+    color: var(--cyan);
+    font-weight: 600;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent;
+    color: var(--cyan);
+    box-shadow: none;
+}
+
+.accordion-button::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2306b6d4'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.mavcom-logo {
+    height: 48px;
+}
+
+.partner-logos {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.enrich-logo-footer {
+    background-color: white;
+    color: var(--primary-blue);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid #e5e7eb;
+}
+
+.maswings-logo {
+    color: #10b981;
+    font-weight: bold;
+}
+
+.firefly-logo {
+    color: #f97316;
+    font-weight: bold;
+}
+
+.social-media {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.social-link {
+    color: var(--text-light);
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+
+.social-link:hover {
+    color: var(--secondary-blue);
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+.copyright {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.legal-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.legal-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.legal-links a:hover {
+    color: var(--secondary-blue);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-nav {
+        display: none;
+    }
+    
+    .login-banner-content {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    
+    .login-btn {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    .header-actions {
+        gap: 8px;
+    }
+    
+    .nav-tabs .nav-link {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+    
+    .content-title {
+        font-size: 2rem;
+    }
+    
+    .content-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .store-badges {
+        justify-content: center;
+    }
+    
+    .partner-logos {
+        justify-content: center;
+        margin-bottom: 24px;
+    }
+    
+    .social-media {
+        justify-content: center;
+    }
+    
+    .legal-links {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a1a1a1;
+}
